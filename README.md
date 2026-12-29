@@ -19,3 +19,8 @@ The hero uses a remote Unsplash landscape photo. You can replace its URL in `sty
 
 ## Deploy
 This is a static website. Enable GitHub Pages from **Settings → Pages → Deploy from a branch → main → /(root)**.
+
+
+## Deployment
+
+This site is deployed with GitHub Pages using the workflow in `.github/workflows/deploy-pages.yml`. Every push to `main` triggers a deployment.
